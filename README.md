@@ -85,6 +85,7 @@ Monitoramento em tempo real
 # Autor
 
 Desenvolvido por Kayque
-💡 Observação
+
+#  Observação
 
 Projeto desenvolvido para fins de aprendizado em sistemas embarcados, redes e automação.
